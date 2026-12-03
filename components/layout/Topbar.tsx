@@ -75,7 +75,7 @@ export default function Topbar() {
         {/* Logo final, fond transparent, marges vides retirées (1420 × 535). */}
         <Link href="/" className={styles.logoLink} aria-label="CKlayser, retour à l’accueil">
           <Image
-            src="/brand/logo.png"
+            src="/brand/logo-v2.png"
             alt="CKlayser"
             width={1420}
             height={535}

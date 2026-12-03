@@ -74,7 +74,7 @@ lib/                      types.ts, catalog.ts (requêtes + formatage), app-stat
                           sidebar.ts (cookie), hooks.ts, theme.ts
 lib/studio/               modèle de données, animation, store et moteur de rendu du Studio
 public/
-  brand/logo.png          logo fourni, fond rendu transparent, marges vides retirées (1558 × 581)
+  brand/logo-v2.png          logo final (nom versionné pour éviter les caches), fond transparent (1420 × 535)
   watch/echos-aelith/     épisode 1 : s1e1-pov1..3.mp4 ; épisode 2 : s1e2.mp4 ;
                           extrait du hero : s1e2-extrait.mp4 (+ affiches -poster.webp)
   hero/ series/ universes/ avatars/   visuels SVG de remplacement
